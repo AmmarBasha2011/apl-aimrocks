@@ -1,0 +1,20 @@
+{
+  "name": "aimrocks",
+  "package": "aimrocks",
+  "version": "1.0.0",
+  "title": "مكتبة aimrocks — مكتبة aimrocks للغة APL للغة APL",
+  "description": "مكتبة aimrocks للغة APL. كلمات عربية للغة APL تلف حزمة aimrocks.",
+  "entry": "aimrocks_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aimrocks"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aimrocks"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aimrocks"
+}
