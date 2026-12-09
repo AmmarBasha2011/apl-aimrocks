@@ -3,7 +3,7 @@
  "package": "aimrocks",
  "version": "1.0.0",
  "title": "مكتبة aimrocks للغة APL",
- "description": "مكتبة aimrocks للغة APL. كلمات عربية للغة APL تلف حزمة aimrocks.",
+ "description": "التعامل مع RocksDB بأسماء عربية: فتح القواعد، وعائلات الأعمدة، وإغلاقها.",
  "entry": "aimrocks_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
